@@ -1,0 +1,200 @@
+.App{
+  background-color: white;
+  padding: 65px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+
+  animation: fadeIn 1s ease-in forwards;
+}
+.header{
+  margin-top: none;
+}
+h1{
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  color: #333333;
+  margin-bottom: 10px;
+  font-size: 2.5rem;
+}
+.header-p{
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  color: #666666;
+  font-size: 1rem;
+  margin-bottom: 20px;
+}
+.google-div{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.google-button{
+  display: flex;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  color: rgb(94, 94, 94);
+  border: 1px solid #ccc;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-bottom: 30px;
+  margin-top: 20px;
+  width: 430px;
+}
+.google-icon{
+  width: 30px;
+  height: 30px;
+  margin-right: 10px;
+}
+.divider{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 350px;
+  color: #8a8a8a;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.divider::before,
+.divider::after{
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: #d0d0d0;
+}
+.form{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+.form-input{
+  width: 415px;
+  padding: 10px;
+  margin-bottom: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  height: 30px;
+  color: #333333;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.form-p{
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  color: #6d6565;
+  font-size: 1rem;
+  margin-bottom: 5px;
+}
+.form-secondary{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 440px;
+  margin-bottom: 20px;
+  margin-top: none;
+  font-size: small;
+}
+
+.checkbox-container{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.checkbox-label{
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+.check-box{
+  margin-right: 8px;  
+  width: 13px;
+  height: 13px;
+  transition: background-color 0.3s ease; 
+  cursor: pointer;
+}
+
+.check-box:checked{
+  background-color: #7F265B;
+  accent-color: #7F265B;
+}
+
+.check-box:hover{
+  background-color: #7F265B;
+}
+.checkbox-label{
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  color: #666666;
+}
+a{
+  text-decoration: none;
+  color: #7F265B;
+}
+a:hover{
+  text-decoration: underline;
+}
+.button-form{
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  width: 440px;
+  padding: 10px;
+  height: 50px;
+  background-color: #7F265B;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  transition: all 0.8s ease;
+}
+
+.button-form:hover{
+  background-color: #5f1d45;
+  transform: scale(1.02);
+}
+
+.button-form:active{
+  transform: scale(0.98);
+}
+
+.button-form.animate{
+  animation: login-onClick 0.8s ease;
+}
+.footer{
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+@keyframes fadeIn{
+  from{
+    opacity: 0;
+  }
+  to{
+    opacity: 1;
+  }
+}
+
+@keyframes login-onClick{
+  0%{
+    width: 440px;
+    border-radius: 5px;
+  }
+  50%{
+    width: 50px;
+    border-radius: 50%;
+  }
+  100%{
+    width: 440px;
+    border-radius: 5px;
+  }
+}
